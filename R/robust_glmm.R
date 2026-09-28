@@ -1,6 +1,6 @@
 #' robust_glmm (Robust standard errors for glmer/merMod objects)
 #'
-#' Create a matrix of replicate weights.
+#' Compute robust standard errors for generalized linear mixed models.
 #'
 #' @param model The glmer model object.
 #'

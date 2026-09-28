@@ -13,7 +13,7 @@ robust_glmm(model)
 Outputs a data.frame of results comparing model-based standard errors compared to robust standard errors. diag signifies how much larger the robust vs MBSE is.
 }
 \description{
-Create a matrix of replicate weights.
+Compute robust standard errors for generalized linear mixed models.
 }
 \examples{
 \dontrun{
