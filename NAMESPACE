@@ -13,7 +13,6 @@ export(pool_ps_subclass)
 export(r2mm)
 export(robust_glmm)
 export(wildcb)
-import(merDeriv)
 importFrom(Matrix,bdiag)
 importFrom(janitor,
   adorn_ns,

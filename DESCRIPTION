@@ -18,8 +18,10 @@ Imports:
     lme4,
     Matrix,
     rlang,
-    merDeriv,
+    utils,
     sandwich
+Suggests:
+    merDeriv
 Depends: 
     R (>= 4.1)
 Config/roxygen2/version: 8.1.0
